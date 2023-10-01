@@ -96,3 +96,61 @@ else
     // Run the code if both conditions are false
 }
 ```
+
+## Loops
+
+### For Loop
+
+The for loop is used to iterate over a list. It also creates a new scope just like the function which includes the iterator variable.
+
+```js
+let list = ["item 1", "item 2", "item 3"]
+
+for (item : list)
+{
+    print(item)
+}
+```
+
+You can create a list of numbers using the `range` function like in Python.
+
+```js
+for (i : range(10)) // 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+{
+    print(i)
+}
+```
+
+You can get the length of an array or string using the `len` function.
+
+```js
+let list = ["item 1", "item 2", "item 3"]
+
+for (i : range(len(list)))
+{
+    print(list[i])
+}
+```
+
+### While Loops
+
+While loops repeat until the condition is false.
+The while loop creates a new scope just like the function and for loop.
+
+```js
+while (condition)
+{
+    // Run this code until the condition variable is false
+}
+```
+
+Example usage:
+
+```js
+let i = 0
+while (i < 10)
+{
+    print(i)
+    i += 1
+}
+```
