@@ -154,3 +154,43 @@ while (i < 10)
     i += 1
 }
 ```
+
+## Classes
+
+You can create classes using the `class` keyword
+
+```js
+class ClassName
+{
+    fn ClassName()
+    {
+        // Constructor
+    }
+}
+
+const instance = ClassName() // Create an instance of the class
+```
+
+You can create a constructor which is called every time you create a new instance of the class.
+
+You can also have variables inside the class
+
+```js
+class ClassName
+{
+    const constant = "class constant"
+    let variable = "class variable"
+
+    fn ClassName()
+    {
+        // Constructor
+        variable = "new variable"
+    }
+}
+
+const instance = ClassName() // Create an instance of the class
+print(instance.constant) // -> class constant
+print(instance.variable) // -> new variable
+```
+
+You can access properties by separating the instance name and the property name with a "."
