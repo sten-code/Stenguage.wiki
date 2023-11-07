@@ -1,5 +1,3 @@
-# Features & Functions
-
 ## Built-in Functions
 
 ### print
